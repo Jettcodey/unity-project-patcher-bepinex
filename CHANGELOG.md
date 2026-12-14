@@ -1,4 +1,7 @@
-﻿# 1.0.9
+﻿# 1.0.10
+- Only use the patcher namespace in the editor
+
+# 1.0.9
 - Update BepInEx from v5.4.22.0 to v5.4.23.5
 
 # 1.0.8
